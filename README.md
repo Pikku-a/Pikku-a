@@ -1,7 +1,7 @@
 <div align=center>
 (｡･ω･)ゞ Yo. <br/>
-I'm just a wandering <del>adventurer</del> coder. <br/>
-Here is  some tea for you 🍵╰('-' ) <br/>
+I'm just a wandering <del>adventurer</del> coder. My FOSS stuff is <a href="https://codeberg.org/pikku-a">on another place</a>. <br/><br/>
+Here is  some tea for you 🍵╰('-' ) <br/> 
 <a href="https://pikkua.com/games/">While you drink, check out my games.</a> <br/><br/>
 
 ![](https://raw.githubusercontent.com/Pikku-a/Pikku-a/refs/heads/main/sailormoon-pikku-a.webp)
