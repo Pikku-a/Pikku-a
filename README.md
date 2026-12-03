@@ -12,7 +12,7 @@ Tools I use sometimes<br/>
 [![My Skills](https://skillicons.dev/icons?i=linux,gamemakerstudio,godot,nodejs,git)](https://skillicons.dev)
 <br/>
 Programming language skill in order<br/>
-[![My Skills](https://skillicons.dev/icons?i=gamemakerstudio,godot,html,js,py,c,cpp,bash)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=gamemakerstudio,godot,html,js,c,py,cpp,bash)](https://skillicons.dev)
 
 <!--img height=200 align="center" src="https://github-readme-stats.vercel.app/api/top-langs?username=Pikku-a&layout=compact&langs_count=8&card_width=320" /-->
 
